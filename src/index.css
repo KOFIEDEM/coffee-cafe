@@ -4,15 +4,11 @@
 @tailwind components;
 @tailwind utilities;
 
-@keyframes spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
-.spin {
-    animation: spin 4s linear infinite;
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
 }

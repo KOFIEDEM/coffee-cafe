@@ -1,5 +1,10 @@
 import React from 'react';
 import Img2 from '../../assets/coffee2.png';
+import { Link } from "react-scroll";
+
+<Link to="services" smooth={true} duration={500}>
+  Services
+</Link>
 
 const ServicesData = [
     {
